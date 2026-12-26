@@ -1,0 +1,27 @@
+name: Profile dashboard
+on:
+  schedule:
+    - cron: '3-58/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/dashboard.yml
+      - .github/dashboard.mjs
+
+permissions:
+  contents: write
+concurrency: profile-dashboard
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Refresh public metrics
+        run: node .github/dashboard.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
