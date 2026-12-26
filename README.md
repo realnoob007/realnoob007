@@ -1,23 +1,21 @@
 ![Yintong Chen · Individual Developer & Researcher in Artificial Intelligence](./profile.svg)
 
+I study how AI agents make decisions and build tools for voice, vision and language.  
+“One more experiment” is how I tell time.
+
 [**Metis Lab**](https://metis-lab.org/) &nbsp; · &nbsp; [**CometAPI**](https://www.cometapi.com/console/login?aff=T9BX) (referral)
 
-### [TetrisAce](https://github.com/realnoob007/TetrisAce) · Can you beat my AI?
+### GitHub activity
 
-My agent moves and rotates at the same time. I turn the music down to park.
+[![GitHub stars, forks, followers and contributions over the last 52 weeks](https://raw.githubusercontent.com/realnoob007/realnoob007/metrics/dashboard.svg)](https://github.com/realnoob007/realnoob007/actions/workflows/dashboard.yml)
 
-[![Moving and rotating together saved a median of 1.80 seconds in 100 paired 40-line sprints.](./sprints.svg)](https://realnoob007.github.io/TetrisAce/explorer.html)
+Stars and forks across [my original public repos](https://github.com/realnoob007?tab=repositories&type=source) · &nbsp; [Checks every 5 min](https://github.com/realnoob007/realnoob007/actions/workflows/dashboard.yml)
 
-Each dot is one simulated sprint. Only the timing changed. Every piece landed in the same place.
+### Selected projects
 
-[**Play against the AI**](https://realnoob007.github.io/TetrisAce/?mode=duel) &nbsp; · &nbsp; [Explore the data](https://realnoob007.github.io/TetrisAce/explorer.html) &nbsp; · &nbsp; [Read the study](https://github.com/realnoob007/TetrisAce/blob/main/docs/benchmarks/40l/40L-Study.pdf)
-
-### Off the board
-
-| Project | What it does |
-| :--- | :--- |
-| [**Convo**](https://github.com/realnoob007/convo) | Turn a script into a conversation. Cast the voices and direct the pauses. |
-| [**ExtendAI**](https://github.com/realnoob007/ExtendAI) | Let a language model search the web, read PDFs and analyze images. |
-| [**claude2api-deploy**](https://github.com/realnoob007/claude2api-deploy) | Deploy a Claude-compatible API proxy with Docker Compose. |
-
-**182 stars** &nbsp; · &nbsp; **36 forks** &nbsp; · &nbsp; 4 featured projects · Dec 2026
+| Project | Focus | What you can do |
+| :--- | :--- | :--- |
+| [**ExtendAI**](https://github.com/realnoob007/ExtendAI) | Multimodal AI | Let a model search the web, analyze images and read PDFs. |
+| [**Convo**](https://github.com/realnoob007/convo) | Voice | Cast voices, edit dialogue and direct the awkward pauses. |
+| [**TetrisAce**](https://github.com/realnoob007/TetrisAce) | Planning | [Play against an agent](https://realnoob007.github.io/TetrisAce/?mode=duel) or [explore the experiments](https://realnoob007.github.io/TetrisAce/explorer.html). |
+| [**Claude2API**](https://github.com/realnoob007/claude2api-deploy) | Infrastructure | Run a Claude-compatible API proxy with Docker Compose. |
