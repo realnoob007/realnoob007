@@ -1,7 +1,9 @@
 ![Yintong Chen · Individual Developer & Researcher in Artificial Intelligence](./profile.svg)
 
-I study how AI agents make decisions and build tools for voice, vision and language.  
-“One more experiment” is how I tell time.
+**Research** &nbsp; Deep Learning · Natural Language Processing (NLP) · Agentic Systems  
+**Engineering** &nbsp; AI Infrastructure · Full-Stack Development · DevOps
+
+I work across the stack, so I know exactly who to blame when something breaks.
 
 [**Metis Lab**](https://metis-lab.org/) &nbsp; · &nbsp; [**CometAPI**](https://www.cometapi.com/console/login?aff=T9BX) (referral)
 
@@ -9,7 +11,7 @@ I study how AI agents make decisions and build tools for voice, vision and langu
 
 [![GitHub stars, forks, followers and contributions over the last 52 weeks](https://raw.githubusercontent.com/realnoob007/realnoob007/metrics/dashboard.svg)](https://github.com/realnoob007/realnoob007/actions/workflows/dashboard.yml)
 
-Stars and forks across [my original public repos](https://github.com/realnoob007?tab=repositories&type=source) · &nbsp; [Checks every 5 min](https://github.com/realnoob007/realnoob007/actions/workflows/dashboard.yml)
+Stars and forks from [public repos I created](https://github.com/realnoob007?tab=repositories&type=source) &nbsp; · &nbsp; [Checks every 5 min](https://github.com/realnoob007/realnoob007/actions/workflows/dashboard.yml)
 
 ### Selected projects
 
